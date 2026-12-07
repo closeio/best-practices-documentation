@@ -2,7 +2,7 @@
   "name": "@closeio/best-practices-documentation",
   "version": "0.6.0",
   "description": "Tooling to document best practices in your code base.",
-  "author": "Trey Cucco",
+  "author": "Close Team <engineering@close.com>",
   "main": "index.js",
   "scripts": {
     "build": "npm run clean && npm run build:esm && npm run build:cjs",
